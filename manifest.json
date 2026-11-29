@@ -1,6 +1,6 @@
 {
   "name": "Aurion Insider",
-  "short_name": "Insider",
+  "short_name": "Aurion Insider",
   "start_url": "./dashboard.html",
   "scope": "./",
   "display": "standalone",
