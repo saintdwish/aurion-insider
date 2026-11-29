@@ -77,31 +77,81 @@ body.m .hg,body.m .ug,body.m .bg2{grid-template-columns:1fr}
 .pw{display:flex;align-items:center;gap:14px;padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--ln)}
 .pw .ic{width:56px;height:56px;border-radius:50%;background:#112240;border:1px solid var(--sv);display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--sv)}
 .sg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+
+/* ===== TEMA GAMBAR 2: navy + aksen biru ===== */
+:root{--ln:rgba(80,150,255,.26);--bl:#2b9cff}
+.bl{color:var(--bl)}
+.card{background:rgba(7,20,52,.62);border:1px solid rgba(80,150,255,.32);border-radius:18px;box-shadow:0 8px 32px rgba(0,0,0,.55),0 0 22px rgba(43,120,255,.12),inset 0 1px rgba(255,255,255,.08)}
+.btn.chrome{background:linear-gradient(180deg,#3a8dff,#1456d6);color:#fff;border-color:#5aa6ff;box-shadow:0 0 18px rgba(43,120,255,.45)}
+.rb.VIP,.rb.VVIP{color:#8cc4ff;border-color:rgba(80,150,255,.6);background:rgba(43,120,255,.16)}
+.inp:focus{border-color:var(--bl);box-shadow:0 0 12px rgba(43,156,255,.3)}
+.chromet{background:none;-webkit-text-fill-color:currentColor;color:#4aa8ff}
+#side{width:230px;background:linear-gradient(rgba(2,12,27,.5),rgba(2,12,27,.5)),url(side.png) center/cover;border-right:1px solid rgba(80,150,255,.4);box-shadow:4px 0 28px rgba(43,120,255,.18);transition:transform .25s;padding:22px 14px 18px}
+.slogo{width:150px;max-width:100%;height:auto;object-fit:contain;display:block;margin:0 auto 26px;filter:drop-shadow(0 0 14px rgba(80,150,255,.35))}
+.nv{position:relative;padding:12px 14px;border-radius:12px}
+.nv.on{background:linear-gradient(90deg,#1f6feb,#0b3b9e);border-color:transparent;box-shadow:0 0 20px rgba(31,111,235,.5)}
+.nv.on:before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:3px;border-radius:3px;background:#8cc4ff}
+#main{margin-left:230px;transition:margin .25s}
+body.nosb #side{transform:translateX(-100%)}body.nosb #main{margin-left:0}
+#bnav{background:linear-gradient(rgba(2,12,27,.7),rgba(2,12,27,.7)),url(side.png) center/cover;border-top:1px solid rgba(80,150,255,.35)}
+#bnav a.on{color:#4aa8ff}#bnav a.on i{filter:drop-shadow(0 0 6px rgba(43,156,255,.7))}
+#top{gap:12px;position:relative;padding-bottom:14px;margin-bottom:22px}
+#top:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,rgba(80,150,255,.8),rgba(80,150,255,.05))}
+.ib2{position:relative;background:none;border:0;color:#cfe3ff;font-size:19px;cursor:pointer;padding:6px 8px}
+#bdot{position:absolute;top:4px;right:6px;width:8px;height:8px;border-radius:50%;background:#ff4d4d;box-shadow:0 0 6px #ff4d4d}
+.mlogo{display:none;height:44px;object-fit:contain}
+.adm{display:flex;align-items:center;gap:8px;background:none;border:0;color:#fff;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.av2{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#2b9cff,#1456d6);display:flex;align-items:center;justify-content:center;font-weight:800}
+#ddm{position:absolute;right:0;top:44px;min-width:210px;z-index:30;background:rgba(7,20,52,.97);border:1px solid rgba(80,150,255,.4);border-radius:14px;padding:6px;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+.ddi{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;color:#fff;font:inherit;font-size:13px;padding:10px 12px;border-radius:10px;cursor:pointer;text-align:left}.ddi:hover{background:rgba(80,150,255,.14)}
+body.m #sbt{display:none}body.m .mlogo{display:block}body.m #adminName2{display:none}
+.dl{display:inline-block;color:var(--bl);font-size:16px;font-weight:600;padding-bottom:6px;border-bottom:2px solid var(--bl);margin-bottom:14px}
+.wl{font-size:34px;font-weight:800;line-height:1.1}body.m .wl{font-size:26px}
+.onl{display:flex;align-items:center;gap:8px;margin:10px 0 22px;color:#22c55e;font-weight:700}.onl i{width:11px;height:11px;border-radius:50%;background:#22c55e;box-shadow:0 0 10px rgba(34,197,94,.9)}
+.sc{display:flex;align-items:center;gap:14px;position:relative;overflow:hidden;padding:18px}
+.sci{flex:none;width:48px;height:48px;border-radius:50%;background:rgba(43,156,255,.16);border:1px solid rgba(80,150,255,.3);display:flex;align-items:center;justify-content:center;font-size:20px;color:#4aa8ff}
+.sc .l{font-size:13px;color:#cfe3ff}.sc .n{font-size:30px;font-weight:800;margin:2px 0}.sc .dd2{font-size:10px;color:var(--up);font-weight:600}.sc .dd2.z{color:var(--mu)}
+.sc svg{position:absolute;right:0;bottom:0;width:52%;height:62%;pointer-events:none}
+.sec2{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700;margin:6px 0 14px}.sec2 i{color:var(--bl)}.sec2:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(80,150,255,.4),transparent)}
+.qb{flex:1;display:flex;align-items:center;gap:12px;padding:18px;background:linear-gradient(135deg,rgba(25,80,190,.45),rgba(8,24,64,.6));border:1px solid rgba(80,150,255,.45);border-radius:16px;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 0 18px rgba(43,120,255,.18)}
+.qb>i:first-child{font-size:22px;color:#4aa8ff}.qb span{flex:1;text-align:left}
+.qb .ar{width:26px;height:26px;border-radius:50%;border:1px solid rgba(80,150,255,.6);display:flex;align-items:center;justify-content:center;font-size:11px;color:#8cc4ff}
+.ach{display:flex;align-items:center;gap:10px;margin-bottom:14px}.ach i{color:var(--bl)}.ach b{flex:1;font-size:16px}
+.ach button{background:none;border:0;color:var(--bl);font:inherit;font-size:12px;cursor:pointer}
+.tl{position:relative;margin:0;padding:0 0 0 22px;list-style:none}
+.tl:before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:rgba(80,150,255,.45)}
+.tl li{position:relative;padding:9px 0;border-bottom:1px solid rgba(80,150,255,.12);display:block}.tl li:last-child{border:0}
+.tl li:before{content:"";position:absolute;left:-21px;top:14px;width:10px;height:10px;border-radius:50%;background:var(--bl);box-shadow:0 0 8px rgba(43,156,255,.8)}
+.tl b{display:block;font-size:13px;font-weight:600;color:#fff;word-break:break-word}.tl small{display:block;font-size:11px;color:var(--mu);margin-top:2px}
 </style>
 </head>
 <body>
-<aside id="side"><div class="brand"><img src="logo.png" alt="" onerror="this.style.display='none'"><div><b class="chromet">AURION</b><small>Insider</small></div></div><div id="sideNav" style="display:flex;flex-direction:column;gap:6px"></div><span style="flex:1"></span><button class="nv" onclick="logoutAdmin()" style="color:var(--dn)"><i class="fa-solid fa-right-from-bracket"></i>Logout</button></aside>
+<aside id="side"><img class="slogo" src="logo.png" alt=""><div id="sideNav" style="display:flex;flex-direction:column;gap:8px"></div><span style="flex:1"></span><button class="nv" onclick="logoutAdmin()" style="color:var(--dn)"><i class="fa-solid fa-right-from-bracket"></i>Logout</button></aside>
 
 <div id="main">
   <div id="top">
-    <div class="brand"><img src="logo.png" alt="" onerror="this.style.display='none'"><div><b class="chromet">AURION</b><small>Insider</small></div></div>
-    <h2 id="pgTitle" class="pt" style="margin:0">Dashboard</h2><span class="sp"></span>
-    <button class="chip" id="modeb"></button>
+    <button class="ib2" id="sbt" onclick="toggleSb()" title="Sembunyikan/tampilkan sidebar"><i class="fa-solid fa-bars-staggered"></i></button>
+    <img class="mlogo" src="logo.png" alt=""><span id="pgTitle" hidden></span><span class="sp"></span>
+    <button class="ib2" id="bell" onclick="bellClick()" title="Aktivitas"><i class="fa-regular fa-bell"></i><b id="bdot" hidden></b></button>
+    <div style="position:relative"><button class="adm" onclick="toggleDd(event)"><span class="av2" id="avl">A</span><span id="adminName2">Admin</span><i class="fa-solid fa-chevron-down" style="font-size:10px"></i></button>
+      <div id="ddm" hidden><button class="ddi" id="modeb"></button><button class="ddi" style="color:var(--dn)" onclick="logoutAdmin()"><i class="fa-solid fa-right-from-bracket"></i> Logout</button></div></div>
   </div>
 
   <div id="tab-home" class="tab on">
     <div class="hg"><div>
-      <h2 class="pt" style="font-size:22px">Selamat Datang <span id="adminName">ADMIN</span></h2>
-      <div style="display:flex;align-items:center;gap:8px;margin:10px 0 22px"><i style="width:12px;height:12px;border-radius:50%;background:#22c55e;box-shadow:0 0 10px rgba(34,197,94,.8)"></i><b style="font-size:17px">Sistem Online</b></div>
+      <span class="dl">Dashboard</span>
+      <h1 class="wl">Selamat Datang <span class="bl" id="adminName">ADMIN</span></h1>
+      <div class="onl"><i></i>Sistem Online</div>
       <div class="st mb">
-        <div class="card"><span class="lbl"><i class="fa-solid fa-users chromet"></i> Total User</span><div class="n" id="statUser">0</div><div class="d z" id="dUser"></div></div>
-        <div class="card"><span class="lbl"><i class="fa-solid fa-crown chromet"></i> Total VIP</span><div class="n chromet" id="statVip">0</div><div class="d z" id="dVip"></div></div>
+        <div class="card sc"><div class="sci"><i class="fa-solid fa-users"></i></div><div><div class="l">Total User</div><div class="n" id="statUser">0</div><div class="dd2 z" id="dUser"></div></div><svg id="spU" viewBox="0 0 100 40" preserveAspectRatio="none"></svg></div>
+        <div class="card sc"><div class="sci"><i class="fa-solid fa-crown"></i></div><div><div class="l">Total VIP</div><div class="n" id="statVip">0</div><div class="dd2 z" id="dVip"></div></div><svg id="spV" viewBox="0 0 100 40" preserveAspectRatio="none"></svg></div>
       </div>
-      <h3 class="sec">Aksi Cepat</h3>
-      <div class="qa mb"><button class="btn" onclick="switchTab('users');document.getElementById('searchUser').focus()"><i class="fa-solid fa-search"></i> Cari User</button><button class="btn" onclick="switchTab('broadcast')"><i class="fa-solid fa-bullhorn"></i> Pengumuman</button></div>
+      <h3 class="sec2"><i class="fa-solid fa-bolt"></i> Aksi Cepat</h3>
+      <div class="qa mb"><button class="qb" onclick="switchTab('users');document.getElementById('searchUser').focus()"><i class="fa-solid fa-user"></i><span>Cari User</span><i class="fa-solid fa-arrow-right ar"></i></button><button class="qb" onclick="switchTab('broadcast')"><i class="fa-solid fa-hashtag"></i><span>Pengumuman</span><i class="fa-solid fa-arrow-right ar"></i></button></div>
     </div>
-    <div><h3 class="sec">Aktivitas Terbaru</h3><div class="card"><ul class="act" id="actList"></ul></div></div></div>
+    <div class="card"><div class="ach"><i class="fa-solid fa-bolt"></i><b>Aktivitas Terbaru</b><button id="actMore" onclick="actAll=!actAll;renderHome()">Lihat Semua →</button></div><ul class="tl" id="actList"></ul></div></div>
   </div>
+
 
   <div id="tab-users" class="tab">
     <h2 class="pt">Database User</h2><p class="sub">Daftar member terhubung ke Google Sheets.</p>
@@ -233,15 +283,6 @@ function diffUsers(users,quiet){
   }
   try{localStorage.setItem('ins_snap',JSON.stringify(cur))}catch(e){}
 }
-function renderHome(){
-  const act=actLoad(),sod=new Date().setHours(0,0,0,0);
-  const j=act.filter(a=>a.type==='join'&&a.t>=sod).length,u=act.filter(a=>a.type==='upgrade'&&a.t>=sod).length;
-  const d=(el,n)=>{el.className='d'+(n?'':' z');el.innerHTML='<i class="fa-solid fa-arrow-up"></i> +'+n+' hari ini'};
-  d($('dUser'),j);d($('dVip'),u);
-  $('statUser').innerText=globalUsers.length;
-  $('statVip').innerText=globalUsers.filter(x=>x.role==='VIP'||x.role==='VVIP').length;
-  $('actList').innerHTML=act.slice(0,8).map(a=>`<li><span>${esc(a.text)}<small>(${ago(a.t)})</small></span></li>`).join('')||'<div class="empty">Belum ada aktivitas tercatat. Muncul saat ada user baru, perubahan role, atau pengumuman.</div>';
-}
 
 /* ===== USERS ===== */
 async function loadUsers(quiet){
@@ -372,6 +413,35 @@ async function pushEnable(){
 }
 
 /* ===== INIT ===== */
+/* ===== TAMPILAN GAMBAR 2: sidebar, bell, menu admin, sparkline ===== */
+let actAll=false;
+function toggleSb(){const h=document.body.classList.toggle('nosb');localStorage.setItem('isb',h?'1':'0')}
+if(localStorage.getItem('isb')==='1')document.body.classList.add('nosb');
+function toggleDd(e){e.stopPropagation();$('ddm').hidden=!$('ddm').hidden}
+document.addEventListener('click',e=>{if(!e.target.closest('#ddm'))$('ddm').hidden=true});
+$('adminName2').innerText=adminUser;$('avl').innerText=adminUser.charAt(0).toUpperCase();
+if(!localStorage.getItem('ins_seen'))localStorage.setItem('ins_seen',Date.now());
+function bellClick(){localStorage.setItem('ins_seen',Date.now());switchTab('home');actAll=true;renderHome()}
+function spark(id,ts){
+  const days=14,end0=new Date().setHours(23,59,59,999),pts=[];
+  for(let i=days-1;i>=0;i--){const e=end0-i*864e5;pts.push(ts.filter(t=>t===null||t<=e).length)}
+  const mn=Math.min(...pts),mx=Math.max(...pts),rg=mx-mn||1;
+  const xy=pts.map((v,i)=>(i*100/(days-1)).toFixed(1)+','+(34-((v-mn)/rg)*24).toFixed(1));
+  const line='M'+xy.join(' L'),area=line+' L100,40 L0,40 Z';
+  $(id).innerHTML=`<defs><linearGradient id="g${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b9cff" stop-opacity=".35"/><stop offset="1" stop-color="#2b9cff" stop-opacity="0"/></linearGradient></defs><path d="${area}" fill="url(#g${id})"/><path d="${line}" fill="none" stroke="#3b9cff" stroke-width="1.6" vector-effect="non-scaling-stroke"/>`;
+}
+function renderHome(){
+  const act=actLoad(),sod=new Date().setHours(0,0,0,0);
+  const j=act.filter(a=>a.type==='join'&&a.t>=sod).length,u=act.filter(a=>a.type==='upgrade'&&a.t>=sod).length;
+  const d=(el,n)=>{el.className='dd2'+(n?'':' z');el.innerHTML='<i class="fa-solid fa-arrow-up"></i> +'+n+' hari ini'};
+  d($('dUser'),j);d($('dVip'),u);
+  const vip=globalUsers.filter(x=>x.role==='VIP'||x.role==='VVIP');
+  $('statUser').innerText=globalUsers.length;$('statVip').innerText=vip.length;
+  spark('spU',globalUsers.map(createdAt));spark('spV',vip.map(createdAt));
+  $('actList').innerHTML=act.slice(0,actAll?30:6).map(a=>`<li><b>${esc(a.text)}</b><small>${ago(a.t)}</small></li>`).join('')||'<div class="empty">Belum ada aktivitas tercatat. Muncul saat ada user baru, perubahan role, atau pengumuman.</div>';
+  $('actMore').textContent=actAll?'Ringkas':'Lihat Semua →';
+  $('bdot').hidden=!(act[0]&&act[0].t>(+localStorage.getItem('ins_seen')||0));
+}
 applyMode();switchTab('home');renderHome();loadUsers();
 setInterval(()=>{if(!document.hidden)loadUsers()},30000);
 </script>
